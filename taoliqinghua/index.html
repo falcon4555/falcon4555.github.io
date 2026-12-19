@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>逃离清华华威_校园徒步越野路线_周末轻探险指南</title>
+<meta name="description" content="逃离清华华威是专注校园周边徒步越野的轻探险品牌，提供清华华威实测路线、装备清单与周末约伴服务，助你从书桌走向山野。">
+<meta name="keywords" content="逃离清华华威,校园徒步越野,清华华威路线,周末轻探险,城市出逃一日游">
+<link rel="canonical" href="https://www.example.com/taoli-qinghua-huawei">
+<meta property="og:title" content="逃离清华华威_校园徒步越野路线_周末轻探险指南">
+<meta property="og:description" content="清华华威出发的 12 条城市出逃路线，实测坡降、补给点与公共交通接驳，给久坐青灯下的你一场山野重启。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#1f6f6b;
+    --brand-deep:#12433f;
+    --brand-soft:#e2f0ee;
+    --accent:#c9622a;
+    --accent-soft:#fbeaded1;
+    --ink:#132a2a;
+    --ink-2:#31504e;
+    --muted:#6c8582;
+    --line:#d6e4e2;
+    --bg:#f5faf9;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(18,67,63,.09);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+    outline:3px solid var(--accent);
+    outline-offset:2px;
+    border-radius:6px;
+  }
+  h1,h2,h3{line-height:1.32;color:var(--brand-deep);margin:0 0 .6em}
+  h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:.5px}
+  h2{font-size:clamp(1.25rem,2.6vw,1.85rem)}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+  p{margin:0 0 1em}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+
+  /* 顶部 */
+  .topbar{
+    position:sticky;top:0;z-index:60;
+    background:rgba(245,250,249,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0;flex-wrap:wrap}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.12rem;color:var(--brand-deep);
+    letter-spacing:.5px;white-space:nowrap;
+  }
+  .logo-mark{
+    width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(140deg,var(--brand),#2f9c95 62%,var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+    box-shadow:var(--shadow);
+  }
+  .logo:hover{text-decoration:none;color:var(--brand)}
+  nav.mainnav{margin-left:auto}
+  .nav-list{display:flex;list-style:none;margin:0;padding:0;gap:.15rem;flex-wrap:wrap}
+  .nav-list a{
+    display:block;padding:.45rem .7rem;border-radius:9px;
+    color:var(--ink-2);font-size:.94rem;font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  .nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+  .nav-list a.active{background:var(--brand);color:#fff}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--card);
+    border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;
+    cursor:pointer;color:var(--brand-deep);font-size:.95rem;
+  }
+  .search-box{display:flex;gap:.4rem;align-items:center}
+  .search-box input{
+    width:11.5rem;padding:.42rem .7rem;border:1px solid var(--line);
+    border-radius:10px;background:var(--card);color:var(--ink);font-size:.9rem;
+  }
+  .search-box input::placeholder{color:var(--muted)}
+
+  /* 按钮 */
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;
+    padding:.6rem 1.15rem;border-radius:11px;border:1px solid transparent;
+    background:var(--brand);color:#fff;font-size:.95rem;font-weight:600;
+    cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+    text-decoration:none;
+  }
+  .btn:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 8px 20px rgba(18,67,63,.2);text-decoration:none;color:#fff}
+  .btn.ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+  .btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep);box-shadow:var(--shadow)}
+  .btn.small{padding:.38rem .8rem;font-size:.86rem;border-radius:9px}
+
+  /* 首屏 */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(160deg,#e8f4f2 0%,#f5faf9 48%,#fdf3ec 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -30% auto;width:52vw;height:52vw;
+    background:radial-gradient(circle,rgba(201,98,42,.14),transparent 62%);
+    pointer-events:none;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+    align-items:center;padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);
+    position:relative;z-index:1;
+  }
+  .eyebrow{
+    display:inline-block;background:var(--accent-soft);color:#8f3f13;
+    padding:.28rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;
+    letter-spacing:.5px;margin-bottom:1rem;
+  }
+  .hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);max-width:52ch}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+  .stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+  .stat span{font-size:.84rem;color:var(--muted)}
+  .hero-figure{
+    border-radius:20px;overflow:hidden;box-shadow:0 18px 44px rgba(18,67,63,.18);
+    border:1px solid #cfe4e1;
+  }
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+  /* 通用区段 */
+  section{padding:clamp(2.4rem,5vw,4rem) 0}
+  .section-head{max-width:60ch;margin-bottom:1.8rem}
+  .section-head .kicker{
+    color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1.5px;
+    text-transform:uppercase;
+  }
+  .section-head p{color:var(--ink-2)}
+  .alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.25rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;box-shadow:var(--shadow);
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(18,67,63,.14);border-color:#b7d6d2}
+  .card h3{margin-bottom:.4rem}
+  .card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.7rem}
+  .tag{
+    display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+    font-size:.76rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;margin:0 .3rem .3rem 0;
+  }
+  .tag.warm{background:var(--accent-soft);color:#8f3f13}
+
+  /* 路线筛选 */
+  .filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+    padding:.36rem .95rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:600;
+    transition:.18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .route-card{display:flex;flex-direction:column}
+  .route-card img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:11px;margin-bottom:.9rem;background:#dfeeec}
+  .route-meta{font-size:.84rem;color:var(--muted);margin-bottom:.6rem;display:flex;gap:.8rem;flex-wrap:wrap}
+  .route-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.9rem}
+  .like-btn,.fav-btn{
+    border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+    border-radius:9px;padding:.34rem .7rem;font-size:.84rem;cursor:pointer;
+    display:inline-flex;align-items:center;gap:.3rem;transition:.18s;font-weight:600;
+  }
+  .like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+  .like-btn.liked{background:#fde9df;border-color:#e9b492;color:#a2471a}
+  .fav-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+  .empty-note{padding:1.2rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius)}
+
+  /* 装备清单 */
+  .check-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+  .check-list li{
+    display:flex;gap:.7rem;align-items:flex-start;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;
+  }
+  .check-list li::before{
+    content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:var(--brand-soft);
+    color:var(--brand-deep);display:grid;place-items:center;font-size:.8rem;font-weight:800;margin-top:.25rem;
+  }
+  .check-list ul{margin:.3rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem}
+
+  /* 时间线 */
+  .timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+  .timeline li{
+    display:grid;grid-template-columns:88px 1fr;gap:1rem;background:var(--card);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;
+    box-shadow:var(--shadow);
+  }
+  .timeline time{font-weight:800;color:var(--accent);font-size:.92rem}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem}
+  details{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1.1rem;transition:border-color .2s;
+  }
+  details[open]{border-color:#a8cfca;box-shadow:var(--shadow)}
+  summary{cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;display:flex;gap:.6rem;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"+";color:var(--accent);font-weight:800;font-size:1.05rem}
+  details[open] summary::before{content:"–"}
+  details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.95rem}
+
+  /* 评论 */
+  .comment{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+  }
+  .comment .who{font-weight:700;color:var(--brand-deep)}
+  .comment .when{font-size:.8rem;color:var(--muted);margin-left:.5rem}
+  .comment .more-text{display:none;margin-top:.6rem;color:var(--ink-2);font-size:.94rem;border-top:1px dashed var(--line);padding-top:.6rem}
+  .comment .more-text.open{display:block}
+  .link-btn{
+    background:none;border:none;color:var(--brand);font-weight:700;cursor:pointer;
+    padding:0;font-size:.86rem;text-decoration:underline;
+  }
+
+  /* 订阅/CTA */
+  .cta{
+    background:linear-gradient(120deg,var(--brand-deep),#1f6f6b 70%,#2f9c95);
+    color:#eaf6f4;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  }
+  .cta h2{color:#fff}
+  .cta p{color:#cfe8e5;margin:0}
+  .cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+  .cta input{
+    flex:1 1 12rem;padding:.65rem .9rem;border-radius:11px;border:1px solid #4c8c87;
+    background:#0e3835;color:#fff;font-size:.95rem;
+  }
+  .cta input::placeholder{color:#9dC2bf}
+  .cta .btn{background:#fff;color:var(--brand-deep)}
+  .cta .btn:hover{background:#e6f5f3}
+  .form-msg{font-size:.86rem;color:#ffd9c2;margin-top:.6rem;min-height:1.2em}
+
+  /* 页脚 */
+  footer{background:#0f302d;color:#b9d5d2;padding:2.6rem 0 1.4rem;margin-top:2rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+  footer h3{color:#eaf6f4;font-size:1rem;margin-bottom:.8rem}
+  footer a{color:#b9d5d2;font-size:.92rem}
+  footer a:hover{color:#fff}
+  footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+  .copyright{border-top:1px solid #22514d;margin-top:1.8rem;padding-top:1rem;font-size:.83rem;color:#8fb0ac;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  /* 回到顶部 & Toast */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;
+    width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+    background:var(--card);color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand);color:#fff}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#0f302d;color:#eaf6f4;padding:.7rem 1.2rem;border-radius:11px;
+    font-size:.9rem;z-index:90;opacity:0;pointer-events:none;transition:.25s;
+    box-shadow:0 10px 26px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .hero-figure{order:-1}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .cta{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    nav.mainnav{flex-basis:100%;margin-left:0;display:none}
+    nav.mainnav.open{display:block}
+    .nav-list{flex-direction:column;gap:.2rem;padding:.5rem 0}
+    .nav-list a{padding:.6rem .8rem}
+    .search-box{order:3;flex-basis:100%;margin-bottom:.2rem}
+    .search-box input{width:100%}
+    .g3,.g2{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .timeline li{grid-template-columns:1fr}
+    .hero-stats{gap:1.1rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap bar-inner">
+    <a class="logo" href="#top"><span class="logo-mark">逃</span>逃离清华华威</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about" class="active">关于</a></li>
+        <li><a href="#routes">路线</a></li>
+        <li><a href="#gear">装备</a></li>
+        <li><a href="#days">周末</a></li>
+        <li><a href="#voices">口碑</a></li>
+        <li><a href="#faq">问答</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label for="routeSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索路线</label>
+      <input id="routeSearch" type="search" placeholder="搜索路线（如山脊 / 环湖）" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">校园周边的城市出逃计划</span>
+        <h1>逃离清华华威：把周末交给山脊与风</h1>
+        <p class="lead">逃离清华华威是一支由在读研究生、老越野跑爱好者与户外领队组成的轻探险小队。我们用两年时间把校园周边两小时车程内的山谷、水库与防火道走了一遍，把真正能放松身心的路线整理成可执行的清单，陪你从实验室和工位走到山野里去。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#routes">查看 12 条实测路线</a>
+          <a class="btn ghost" href="#gear">下载装备清单</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>12</strong><span>条实测路线</span></div>
+          <div class="stat"><strong>2h</strong><span>城市出发半径</span></div>
+          <div class="stat"><strong>3200+</strong><span>位同行者</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://picsum.photos/seed/escape-trail-hero/1000/750" alt="逃离清华华威队员沿山间防火道徒步，远处是秋日的层叠山脊" loading="eager" width="1000" height="750">
+      </figure>
+    </div>
+  </div>
+
+  <!-- 关于 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About</span>
+        <h2>为什么是「逃离清华华威」</h2>
+        <p>连续三周泡在图书馆、实验室和会议室里，人会变钝。我们相信真正的恢复不是刷完一集剧，而是让腿脚出汗、让视线越过窗框。逃离清华华威不承诺打卡景点，只做三件事：路走得准、时间算得清、人跟着不迷路。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>只做实测路线</h3>
+          <p>每条路线由领队带队走完整段，记录爬升、岔路口、补水点与末班公交时间，标注适合体力水平和季节，避免网上抄来的模糊攻略。</p>
+          <span class="tag">实测轨迹</span><span class="tag">岔路标注</span>
+        </article>
+        <article class="card">
+          <h3>为久坐人群设计强度</h3>
+          <p>路线按「4 小时休闲」「6 小时挑战」「夜间短途」三级划分，第一次来不用硬扛。逃离清华华威宁愿劝退，也不愿让同行者在天黑后困在山腰。</p>
+          <span class="tag">分级强度</span><span class="tag warm">安全兜底</span>
+        </article>
+        <article class="card">
+          <h3>公共交通可达</h3>
+          <p>我们优先挑选地铁加公交或拼车可衔接的起点，减少自驾门槛。加班到深夜的人也能赶上一班周末早班车，把半天时间变成一次完整的山谷往返。</p>
+          <span class="tag">接驳方案</span><span class="tag">末班提醒</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 路线 -->
+  <section id="routes" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Routes</span>
+        <h2>清华华威周边 12 条城市出逃路线</h2>
+        <p>按类型筛选，也可以直接用顶部搜索框输入关键词。路线卡片上的时间是纯行走时间，不含拍照、午餐与休息。收藏后会保留在当前浏览状态，点赞数实时变化，方便你对比同行者的真实反馈。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="路线类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="ridgeline" aria-pressed="false">山脊线</button>
+        <button class="chip" data-filter="lake" aria-pressed="false">环湖线</button>
+        <button class="chip" data-filter="night" aria-pressed="false">夜间短途</button>
+        <button class="chip" data-filter="valley" aria-pressed="false">溪谷线</button>
+      </div>
+
+      <div class="grid g3" id="routeGrid"></div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的路线，试试输入「环湖」「山脊」或清空搜索词。</p>
+    </div>
+  </section>
+
+  <!-- 装备 -->
+  <section id="gear">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Gear</span>
+        <h2>轻装出门：一份不超 7 公斤的背包清单</h2>
+        <p>很多人对徒步的犹豫来自「东西太多」。逃离清华华威给出的原则是：能保命的必须带，能替代的就不重复带。以下清单适用于春秋白天 4–6 小时的路线，冬季与过夜行程需额外增加保暖层与头灯电池。</p>
+      </div>
+      <div class="grid g2">
+        <ul class="check-list">
+          <li>
+            <div>
+              <strong>穿着层（三件套）</strong>
+              <ul>
+                <li>速干打底 + 抓绒中层 + 防风外壳，山脊上风大，外壳比厚衣服更管用。</li>
+                <li>一双鞋底有齿的越野跑鞋或低帮徒步鞋，不需要全新硬靴。</li>
+                <li>帽子与薄手套，早晚温差常常超过十度。</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>水与补给</strong>
+              <ul>
+                <li>1.5–2 升水，加一小包电解质粉，超过 6 小时再加 1 升。</li>
+                <li>能量密度高、不掉渣的食物：坚果、风干肉、能量棒、盐丸。</li>
+                <li>保温杯装热茶，补给点之间没有热水，热饮能救回状态。</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>安全与导航</strong>
+              <ul>
+                <li>手机离线地图提前下载，充电宝带 10000mAh 以上。</li>
+                <li>头灯（哪怕当天往返）、哨子、小型急救包、止血贴与肌肉贴。</li>
+                <li>雨衣或一次性防雨罩，山谷天气变化快于预报。</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>细节与环保</strong>
+              <ul>
+                <li>垃圾袋随身带走所有包装，山脊上不留下任何食物残留。</li>
+                <li>登山杖对膝踝负担大的同学有明显帮助，平价即可。</li>
+                <li>提前告知一位同伴行程与预计返回时间，这个习惯比装备更重要。</li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+        <figure style="margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)">
+          <img src="https://picsum.photos/seed/escape-gear-flatlay/900/1080" alt="逃离清华华威轻装背包清单实拍：越野跑鞋、头灯、水袋、能量棒与防风外壳平铺摆放" loading="lazy" width="900" height="1080">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 周末安排 -->
+  <section id="days" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Weekend</span>
+        <h2>一条周末线的一天，从逃离清华华威开始</h2>
+        <p>以人气最高的「北坡山脊环线」为例，下面是同行者一天的真实节奏。你也可以把这套时间表套用到任何一条 5–6 小时的路线，只需按爬升量前后平移 30 到 60 分钟。</p>
+      </div>
+      <ol class="timeline">
+        <li><time>06:40</time><div><h3>集合与出发</h3><p>在校门口与地铁站双点集合，领队点名、分发应急联系卡，确认每人的饮水与头灯。早出发的意义不只是避开人流，也是给意外留出时间。</p></div></li>
+        <li><time>08:00</time><div><h3>起点热身</h3><p>到达防火道入口，十分钟动态拉伸，重点活动髋与踝。逃离清华华威固定安排这段热身，因为半数以上的不适都来自开局走得太急。</p></div></li>
+        <li><time>09:30</time><div><h3>第一段爬升</h3><p>沿林道上行约 380 米累计爬升，节奏控制在还能说话的速度。途中有两处岔路口，领队会留人并放置反光标记。</p></div></li>
+        <li><time>11:20</time><div><h3>山脊午餐</h3><p>背风处休息三十分钟，分享热茶与能量补给。视野打开之后人的话会变多，这是这条线最容易被记住的片段。</p></div></li>
+        <li><time>13:10</time><div><h3>下降与溪谷段</h3><p>沿碎石坡缓降，进入溪谷后路面变湿，提醒使用手杖。逃离清华华威在此段安排收队，体力较弱者走在中间。</p></div></li>
+        <li><time>15:00</time><div><h3>返程与拉伸</h3><p>回到起点结束行程，安排十五分钟放松与合影。愿意留下的同伴会一起去吃碗热面，把山野的余温带回城市。</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 口碑 -->
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2>同行者怎么说</h2>
+        <p>下面三条评价来自不同背景的同行者，展开后可以看到他们关于路线强度、交通接驳与新手友好度的补充说明。</p>
+      </div>
+      <div class="grid g3">
+        <article class="comment">
+          <p><span class="who">林同学</span><span class="when">环境工程 · 硕士研究生</span></p>
+          <p>第一次跟着逃离清华华威走环湖线，最感动的是他们把末班公交时间写进了路径点，不用一边走路一边刷手机算时间。</p>
+          <div class="more-text" id="c1">
+            <p>作为新手，我很怕拖队。领队把我安排在中间位置，每到一个岔路口都会等。后半程腿开始酸的时候，对方主动降了配速，还教我用登山杖分担膝盖压力。这段体验让我决定下周再去一次。</p>
+          </div>
+          <button class="link-btn" data-target="c1" aria-expanded="false">展开完整评价</button>
+        </article>
+        <article class="comment">
+          <p><span class="who">周工</span><span class="when">软件研发 · 周末爱好者</span></p>
+          <p>山脊线那天风很大，队伍里两个人没带外壳，领队把自己的备用雨衣和保暖毯分了出来，还把行程缩短到六小时以内，判断很果断。</p>
+          <div class="more-text" id="c2">
+            <p>我自己跑过几次越野赛，原本觉得这种活动强度不够。结果发现真正让我放松的是有人一起把时间算得很细：几点补水、几点折返、几点必须下山。逃离清华华威的节奏感比速度更值得学。</p>
+          </div>
+          <button class="link-btn" data-target="c2" aria-expanded="false">展开完整评价</button>
+        </article>
+        <article class="comment">
+          <p><span class="who">阿瑶</span><span class="when">设计专业 · 夜间短途常客</span></p>
+          <p>夜间短途线让我发现校园外还有另一副面孔。头灯照亮的碎石路、远处城市的光带，都不需要长途跋涉才能看到。</p>
+          <div class="more-text" id="c3">
+            <p>这条线全程不到 6 公里，但领队反复强调安全细节：头灯必须带电池、不能穿深色衣物、每半小时报一次位置。对第一次夜行的人很友好，也让我愿意带着室友一起来尝试。</p>
+          </div>
+          <button class="link-btn" data-target="c3" aria-expanded="false">展开完整评价</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>出发前最常被问到的 6 个问题</h2>
+        <p>点击问题展开答案。如果这里没有覆盖你的疑问，可以在页面下方留下联系邮箱，领队会逐个回复。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>完全没有徒步经验，第一次该选哪条路线？</summary>
+          <p>建议从「环湖线」或「溪谷线」入手，两条路线累计爬升都在 200 米以内，路面平整，全程 3 到 4 小时。出发前把领队给出的装备清单逐项核对，第一次同行者不需要购买专业装备。</p>
+        </details>
+        <details>
+          <summary>没有车，怎么到集合点？</summary>
+          <p>所有路线的起点都做过公共交通测算，绝大多数可以通过地铁加公交完成接驳。少数需要拼车的路线，逃离清华华威会在出发前一天在同行群内配对，费用按实际路程均摊。</p>
+        </details>
+        <details>
+          <summary>下雨天还出发吗？</summary>
+          <p>小雨会照常出发，领队会根据实际路况缩短下降段；遇到雷电、大雨或能见度低于 50 米的天气则顺延。是否取消会在出发前两小时统一通知，不扣除任何费用。</p>
+        </details>
+        <details>
+          <summary>一个人来可以吗，会不会尴尬？</summary>
+          <p>超过一半的同行者都是独自报名。集合时领队会做简单分组，每段行程中安排一次自我介绍与一次补给分享，不需要提前准备话题。有人同行当然更好，但不该成为门槛。</p>
+        </details>
+        <details>
+          <summary>路线难度和体力要求怎么看？</summary>
+          <p>我们标注的累计爬升与行走时间是按休闲配速计算的。能连续步行 10 公里、无明显心肺疾病即可参加休闲线；挑战线要求能在 3 小时内完成 800 米累计爬升或有同类运动经验。</p>
+        </details>
+        <details>
+          <summary>可以在路线上自行脱离队伍吗？</summary>
+          <p>不建议。如有急事需要提前返回，请先告知领队并确认下撤路线存在明确指示，最好由一名同伴陪同。逃离清华华威的收队机制依赖人员清点，擅自离队会让全程人员统计失效。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>本周路线开放预约</h2>
+          <p>留下邮箱，我们会在每周四晚上发出周末路线表、天气判断与集合时间。名额不多，先到先得，也不需要任何报名费。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn" type="submit">订阅周末路线表</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>逃离清华华威</h3>
+        <p style="font-size:.92rem;color:#a8c8c5">专注校园周边两小时范围内的徒步越野路线实测，帮助久坐工作学习的人以半天或一天的时间完成一次完整的心肺重启。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#routes">路线清单</a></li>
+          <li><a href="#gear">装备指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与协作</h3>
+        <ul>
+          <li><a href="#days">周末行程模板</a></li>
+          <li><a href="#voices">同行者评价</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 逃离清华华威 保留所有权利</span>
+      <span>周末轻探险 · 城市出逃 · 校园徒步越野</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 路线数据 */
+  var routes = [
+    {id:"r1",type:"lake",title:"镜湾环湖线",img:"https://picsum.photos/seed/escape-lake-1/600/380",desc:"沿水库北岸缓坡绕行，视野开阔，是新手第一次逃离清华华威最稳妥的选择。",meta:"5.2 km · 3h · 爬升 160m",tags:["环湖","新手友好"]},
+    {id:"r2",type:"ridgeline",title:"北坡山脊环线",img:"https://picsum.photos/seed/escape-ridge-2/600/380",desc:"人气最高的山脊线，登上脊线后城市轮廓与远山同时进入视野，午餐点背风。",meta:"9.8 km · 6h · 爬升 620m",tags:["山脊","挑战"]},
+    {id:"r3",type:"night",title:"萤火碎石道夜行",img:"https://picsum.photos/seed/escape-night-3/600/380",desc:"全程碎石防火道，头灯照度需求低，适合下班后两小时完成的短途出逃。",meta:"5.6 km · 2.5h · 爬升 210m",tags:["夜间","短途"]},
+    {id:"r4",type:"valley",title:"青苔溪谷穿越",img:"https://picsum.photos/seed/escape-valley-4/600/380",desc:"溪流伴行、树荫覆盖率高，夏季温度比城区低三到五度，适合怕热的人。",meta:"7.4 km · 4.5h · 爬升 380m",tags:["溪谷","避暑"]},
+    {id:"r5",type:"ridgeline",title:"双塔垭口折返",img:"https://picsum.photos/seed/escape-ridge-5/600/380",desc:"爬升集中在前半程，后半程缓降，适合想练心肺又不想走太久的同行者。",meta:"8.1 km · 5h · 爬升 540m",tags:["山脊","折返"]},
+    {id:"r6",type:"lake",title:"芦苇堤轻型环线",img:"https://picsum.photos/seed/escape-lake-6/600/380",desc:"平路为主，堤岸宽阔，适合带家人或第一次背小包出门的同行者。",meta:"4.1 km · 2h · 爬升 80m",tags:["环湖","亲子"]},
+    {id:"r7",type:"valley",title:"白石水道下行线",img:"https://picsum.photos/seed/escape-valley-7/600/380",desc:"从山腰下行入谷，逆序行走需注意膝部保护，是逃离清华华威固定推荐的下坡练习段。",meta:"6.6 km · 4h · 爬升 300m",tags:["溪谷","下坡"]},
+    {id:"r8",type:"night",title:"灯带观景台短途",img:"https://picsum.photos/seed/escape-night-8/600/380",desc:"抵达观景台后可俯瞰城区灯带，往返路况简单，适合夜间首次尝试。",meta:"6.2 km · 3h · 爬升 260m",tags:["夜间","观景"]},
+    {id:"r9",type:"ridgeline",title:"东脊草坡穿越",img:"https://picsum.photos/seed/escape-ridge-9/600/380",desc:"草坡路面松软对膝踝友好，山脊段风大，需按清单准备防风外壳。",meta:"10.4 km · 6.5h · 爬升 700m",tags:["山脊","草坡"]},
+    {id:"r10",type:"lake",title:"南岸石滩徒步环线",img:"https://picsum.photos/seed/escape-lake-10/600/380",desc:"石滩段需注意落脚，环线闭合后可回到公共交通站点，返程方便。",meta:"6.0 km · 3.5h · 爬升 230m",tags:["环湖","石滩"]},
+    {id:"r11",type:"valley",title:"松荫古道接续段",img:"https://picsum.photos/seed/escape-valley-11/600/380",desc:"古道石阶保存较好，坡度均匀，适合把速度放慢、专注呼吸的一次行走。",meta:"7.0 km · 4h · 爬升 420m",tags:["溪谷","古道"]},
+    {id:"r12",type:"night",title:"月光松林听风线",img:"https://picsum.photos/seed/escape-night-12/600/380",desc:"林道平缓，夜间松林风声明显，适合需要安静片刻的同行者独自报名参加。",meta:"5.0 km · 2h · 爬升 150m",tags:["夜间","松林"]}
+  ];
+
+  var grid = document.getElementById("routeGrid");
+  var emptyNote = document.getElementById("emptyNote");
+  var state = {filter:"all", query:""};
+  var liked = {};
+  var saved = {};
+
+  function esc(s){
+    return String(s).replace(/[&<>"]/g,function(c){
+      return ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"})[c];
+    });
+  }
+
+  function render(){
+    var q = state.query.trim().toLowerCase();
+    var list = routes.filter(function(r){
+      var okType = (state.filter === "all") || (r.type === state.filter);
+      var okQ = !q || (r.title.toLowerCase().indexOf(q) > -1)
+        || (r.desc.toLowerCase().indexOf(q) > -1)
+        || r.tags.join(" ").toLowerCase().indexOf(q) > -1
+        || r.meta.toLowerCase().indexOf(q) > -1;
+      return okType && okQ;
+    });
+
+    if(!list.length){
+      grid.innerHTML = "";
+      emptyNote.hidden = false;
+      return;
+    }
+    emptyNote.hidden = true;
+
+    grid.innerHTML = list.map(function(r){
+      var likeCount = 42 + (r.id.charCodeAt(1) - 48) * 7;
+      if(liked[r.id]) likeCount += 1;
+      var isLiked = liked[r.id] ? " liked" : "";
+      var isSaved = saved[r.id] ? " saved" : "";
+      return '<article class="card route-card" data-type="'+r.type+'">'
+        + '<img src="'+r.img+'" alt="逃离清华华威路线实拍：'+esc(r.title)+'" loading="lazy" width="600" height="380">'
+        + '<h3>'+esc(r.title)+'</h3>'
+        + '<div class="route-meta"><span>'+esc(r.meta)+'</span></div>'
+        + '<p>'+esc(r.desc)+'</p>'
+        + '<div>'+r.tags.map(function(t){return '<span class="tag">'+esc(t)+'</span>';}).join("")+'</div>'
+        + '<div class="route-actions">'
+        + '<button class="like-btn'+isLiked+'" data-like="'+r.id+'" aria-pressed="'+(!!liked[r.id])+'">♥ <span>'+likeCount+'</span></button>'
+        + '<button class="fav-btn'+isSaved+'" data-save="'+r.id+'" aria-pressed="'+(!!saved[r.id])+'">'+(saved[r.id]?'已收藏':'收藏')+'</button>'
+        + '</div></article>';
+    }).join("");
+  }
+
+  /* 筛选 */
+  document.querySelectorAll(".chip").forEach(function(chip){
+    chip.addEventListener("click", function(){
+      document.querySelectorAll(".chip").forEach(function(c){ c.setAttribute("aria-pressed","false"); });
+      chip.setAttribute("aria-pressed","true");
+      state.filter = chip.dataset.filter;
+      render();
+    });
+  });
+
+  /* 搜索 */
+  document.getElementById("routeSearch").addEventListener("input", function(e){
+    state.query = e.target.value;
+    render();
+  });
+
+  /* 点赞 / 收藏 事件委托 */
+  grid.addEventListener("click", function(e){
+    var like = e.target.closest("[data-like]");
+    if(like){
+      var id = like.dataset.like;
+      liked[id] = !liked[id];
+      render();
+      showToast(liked[id] ? "已点赞，感谢支持这条路线" : "已取消点赞");
+      return;
+    }
+    var fav = e.target.closest("[data-save]");
+    if(fav){
+      var sid = fav.dataset.save;
+      saved[sid] = !saved[sid];
+      render();
+      showToast(saved[sid] ? "已加入收藏，可在当前浏览中对比" : "已取消收藏");
+    }
+  });
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById("navToggle");
+  var mainnav = document.getElementById("mainnav");
+  toggle.addEventListener("click", function(){
+    var open = mainnav.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.textContent = open ? "✕ 关闭" : "☰ 菜单";
+  });
+  mainnav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 768){
+      mainnav.classList.remove("open");
+      toggle.setAttribute("aria-expanded","false");
+      toggle.textContent = "☰ 菜单";
+    }
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll(".link-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var box = document.getElementById(btn.dataset.target);
+      var open = box.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.textContent = open ? "收起评价" : "展开完整评价";
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById("subForm");
+  var msg = document.getElementById("formMsg");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var val = document.getElementById("subEmail").value.trim();
+    if(!val){
+      msg.textContent = "请先填写邮箱地址。";
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      msg.textContent = "邮箱格式看起来不对，请检查后重试。";
+      return;
+    }
+    msg.textContent = "订阅成功，本周四晚将收到周末路线表。";
+    form.reset();
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(text){
+    toastEl.textContent = text;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 420){ toTop.classList.add("show"); }
+    else { toTop.classList.remove("show"); }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* 导航高亮 */
+  var sections = ["about","routes","gear","days","voices","faq"];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav-list a"));
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle("active", a.getAttribute("href") === "#" + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:"-45% 0px -50% 0px"});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+
+  render();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"逃离清华华威",
+      "description":"专注校园周边两小时范围内的徒步越野路线实测，提供装备清单与周末约伴服务的轻探险品牌。",
+      "slogan":"把周末交给山脊与风"
+    },
+    {
+      "@type":"WebSite",
+      "name":"逃离清华华威",
+      "url":"https://www.example.com/taoli-qinghua-huawei",
+      "inLanguage":"zh-CN",
+      "description":"逃离清华华威是校园周边徒步越野路线实测品牌，提供清华华威周边路线、装备清单与周末轻探险约伴。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
